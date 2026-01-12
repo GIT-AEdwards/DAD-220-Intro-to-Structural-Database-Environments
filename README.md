@@ -1,6 +1,6 @@
 # DAD-220-Intro-to-Structural-Database-Environments
 
-# Purpose of this course:
+# Purpose of this course
 Teaches foundational database concepts, focusing on designing, building, and managing relational databases using tools like MySQL and Access, with emphasis on Entity-Relationship (ER) modeling, normalization, SQL querying (DDL, DML, DQL), and data integrity, enabling students to create, manipulate, and analyze structured data for real-world applications.
 
 # Reflection
